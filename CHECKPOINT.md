@@ -8,7 +8,7 @@ This repository is public. Never put secrets, client details or private paths in
 - **Updated:** 1 January 2027 (Sydney), by Claude on Frank.
 - **Machine and path:**
   - Frank: no local clone found (Windows profile searched). WSL on Frank was not searched this session.
-  - Main: not checked from this session.
+  - Main: not used, all work runs on Frank.
 - **Key settings:**
   - Public image files for scheduled social posts. No build, no deploy, no API keys. Voice: not used.
   - Scheduled posts link to these files, so do not rename or delete a file that a post uses.
